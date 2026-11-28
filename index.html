@@ -78,7 +78,7 @@ input[type=text],select{width:100%;min-height:48px;padding:10px 12px;border:1px 
 <p>También hay planes sin prima y/o con descuento por pronto pago.</p>
 <a class="btn alt" id="op" href="#" target="_blank" rel="noopener">Preguntar por otros planes</a>
 </section>
-<p class="mut">Tasa de 10% anual sobre saldo. Cifras aproximadas; las condiciones finales constan en el contrato. Reserva de lote con $150.</p>
+<p class="mut">Tasa de 10% anual sobre saldo. Cifras aproximadas; las condiciones finales constan en el contrato. Reserva de lote con tu primer cuota.</p>
 </main>
 <script>
 var WA="50375871281";
